@@ -1,0 +1,6 @@
+{
+  "name": "Postcard",
+  "description": "A beautiful, premium content-to-image converter that turns raw text into elegant, shareable social media cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
